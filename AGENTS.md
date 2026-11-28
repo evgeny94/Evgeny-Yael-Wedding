@@ -2,7 +2,7 @@
 
 Instructions for every coding agent in this repository (Claude Code reads them through `CLAUDE.md`).
 
-A wedding-video page for Yael & Evgeny (12.7.23). It is a static site with no build step and no tooling. Live at https://evgeny94.github.io/Evgeny-Yael-Wedding/ via GitHub Pages: branch `main`, root folder, legacy build. **Every push to `main` deploys.**
+A wedding-video page for Yael & Evgeny (12.7.23). It is a static site with no build step and no tooling. Live at https://evgeny94.github.io/Evgeny-Yael-Wedding/ via GitHub Pages: branch `develop`, root folder, legacy build. **Every push to `develop` deploys.**
 
 ## Local preview
 
